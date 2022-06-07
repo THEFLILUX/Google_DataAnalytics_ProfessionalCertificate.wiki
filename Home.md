@@ -52,4 +52,3 @@ Bienvenidos a mis notas de estudio del Certificado Profesional de Google Data An
 * [Learn about capstone basics]()
 * [Optional: Building your portfolio]()
 * [Optional: Using your portfolio]()
-* [Putting your certificate to work]()

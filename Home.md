@@ -4,28 +4,30 @@ Bienvenidos a mis notas de estudio del Certificado Profesional de Google Data An
 
 1. Foundations: Data, Data, Everywhere
 * [Introducing data analytics]()
-* [Thinking analytically]()
-* [Exploring the wonderful world of data]()
-* [Setting up a data toolbox]()
-* [Discovering data career possibilities]()
-* [Course Challenge]()
+* [All about analytical thinking]()
+* [The wonderful world of data]()
+* [Set up your toolbox]()
+* [Endless career possibilities]()
+* [Course challenge]()
 2. Ask Questions to Make Data-Driven Decisions
-* [Asking effective questions]()
-* [Making data-driven decisions]()
-* [Learning spreadsheet basics]()
+* [Effective questions]()
+* [Data-driven decisions]()
+* [More spreadsheet basics]()
 * [Always remember the stakeholder]()
 * [Course challenge]()
 3. Prepare Data for Exploration
-* [Data types and data structures]()
+* [Data types and structures]()
 * [Bias, credibility, privacy, ethics, and access]()
 * [Databases: Where data lives]()
 * [Organizing and protecting your data]()
+* [Optional: Engaging in the data community]()
 * [Course challenge]()
 4. Process Data from Dirty to Clean
 * [The importance of integrity]()
 * [Sparkling-clean data]()
 * [Cleaning data with SQL]()
 * [Verify and report on your cleaning results]()
+* [Optional: Adding data to your resume]()
 * [Course challenge]()
 5. Analyze Data to Answer Questions
 * [Organizing data to begin analysis]()
@@ -33,7 +35,6 @@ Bienvenidos a mis notas de estudio del Certificado Profesional de Google Data An
 * [Aggregating data for analysis]()
 * [Performing data calculations]()
 * [Course challenge]()
-* [(Bonus) Intermediate Guide to SQL]()
 6. Share Data Through the Art of Visualization
 * [Visualizing data]()
 * [Creating data visualizations with Tableau]()
@@ -47,7 +48,8 @@ Bienvenidos a mis notas de estudio del Certificado Profesional de Google Data An
 * [More about visualizations, aesthetics, and annotations]()
 * [Documentation and reports]()
 * [Course Challenge]()
-8. Complete a Case Study
-* [Learn about capstone basics - Introduction to the capstone & Sample cases for data analysts]()
+8. Google Data Analytics Capstone: Complete a Case Study
+* [Learn about capstone basics]()
 * [Optional: Building your portfolio]()
 * [Optional: Using your portfolio]()
+* [Putting your certificate to work]()

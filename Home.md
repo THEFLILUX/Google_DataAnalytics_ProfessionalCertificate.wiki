@@ -1,4 +1,4 @@
-Mis notas de estudio del Certificado Profesional de Google Data Analytics.
+Mis notas de estudio del curso Profesional de Google Data Analytics.
 
 1. Foundations: Data, Data, Everywhere
 * [Introducing data analytics]()
